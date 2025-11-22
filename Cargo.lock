@@ -196,6 +196,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "facet-pretty"
+version = "0.31.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6c9c5117c29f789a737f6d5d92fb326ddec0a12d1ac2a165dad0ccef38aca609"
+dependencies = [
+ "facet-core",
+ "facet-reflect",
+]
+
+[[package]]
 name = "facet-reflect"
 version = "0.31.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -318,6 +328,7 @@ dependencies = [
  "facet",
  "facet-deserialize",
  "facet-json",
+ "facet-pretty",
  "rand",
 ]
 

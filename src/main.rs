@@ -1,6 +1,7 @@
 use clap::{Command, arg};
 use facet::Facet;
 use rand::prelude::IndexedRandom;
+use facet_pretty::FacetPretty;
 
 #[derive(Facet)]
 struct DayPlans {
@@ -47,7 +48,9 @@ fn main() {
     let plan = plans
         .choose(&mut rng)
         .expect("The json should not be empty");
+    let plan_pretty = plan.pretty();
 
     println!("The selected plan is:");
-    println!("{plan:?}");
+    println!("{plan_pretty}");
 }
+
