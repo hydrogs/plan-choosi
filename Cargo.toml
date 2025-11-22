@@ -1,0 +1,11 @@
+[package]
+name = "plan-choosi"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = "4.5.53"
+facet = "0.31.4"
+facet-deserialize = "0.31.1"
+facet-json = "0.31.0"
+rand = "0.9.2"
